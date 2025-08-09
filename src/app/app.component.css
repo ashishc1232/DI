@@ -1,0 +1,12 @@
+h1{
+    font-size: 50px;
+    color:brown ;
+}
+
+button{
+    width: 120px;
+    background-color: black;
+    height: 45px;
+    color: white;
+    font-weight: 600;
+}
